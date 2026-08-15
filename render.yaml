@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: lumora-bloom-banquet-crm
+    env: node
+    region: singapore # Nearest low-latency AWS data center to Delhi NCR / India!
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        sync: false # You will paste your actual MongoDB Atlas connection string in the Render web dashboard!

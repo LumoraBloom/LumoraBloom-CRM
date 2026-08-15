@@ -1,0 +1,17 @@
+{
+  "short_name": "Lumora CRM",
+  "name": "Lumora Bloom Banquet CRM & Operations",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffe9be",
+  "theme_color": "#1800ad",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "description": "Luxury Banquet CRM & Sales Pipeline for Lumora Bloom, Raj Nagar Extension"
+}
